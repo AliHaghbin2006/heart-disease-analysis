@@ -1,0 +1,5 @@
+Variable,T-Statistic,P-Value,Significant (p<0.05)
+age,7.5356,0.0,Yes
+chol,3.2134,0.0014,Yes
+trestbps,4.4819,0.0,Yes
+thalach,-14.9265,0.0,Yes
